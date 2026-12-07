@@ -1,0 +1,14 @@
+torch>=2.0
+numpy
+scipy
+h5py
+einops
+omegaconf
+matplotlib
+# upstream neural operator splitting code
+lightning>=2.0
+hydra-core
+torchode
+tqdm
+# tests
+pytest
